@@ -9,7 +9,7 @@ public class Calculator_project{
         int choice;
 
 
-        do{
+        do{ 
             System.out.println("-------Calculator-----");
             System.out.println("1.Additon");
             System.out.println("2.Subtraction");
