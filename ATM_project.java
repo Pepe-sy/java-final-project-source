@@ -3,6 +3,7 @@ import java.util.Scanner;
 public class ATM_project {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
+        // sq,ple test
 
         int balance=5000;
         System.out.println("-------ATM_______");
