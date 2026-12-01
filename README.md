@@ -1,6 +1,6 @@
 
 Original Project & Attribution: Link to the source repository/file, credit the original author, and briefly explain what the existing program does.
-Attribution : Project created by
+Attribution : Project created by aditibais-hub
 Original Project : The existing program simulates basic ATM operations. 
 Starting with a default balance of Rs 5,000, users can check their current balance, deposit funds, withdraw money (with built-in balance validation), or exit the program via an interactive command-line menu.
 
