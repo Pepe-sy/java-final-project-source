@@ -1,22 +1,7 @@
-# Java Mini Projects
 
-A collection of mini projects created using Core Java.
+Original Project & Attribution: Link to the source repository/file, credit the original author, and briefly explain what the existing program does.
+Attribution : Project created by
+Original Project : The existing program simulates basic ATM operations. 
+Starting with a default balance of Rs 5,000, users can check their current balance, deposit funds, withdraw money (with built-in balance validation), or exit the program via an interactive command-line menu.
 
-## Projects
-
-1. Calculator
-   - Performs basic arithmetic operations.
-
-2. ATM Project
-   - Simulates basic ATM operations.
-
-## Technologies Used
-
-- Java
-- Core Java
-- Scanner
-- If-else
-- Switch case
-- Loops
-
-More mini projects will be added regularly.
+Planned New Feature: Clearly describe the feature you plan to add and how it fits into the existing code/classes.
