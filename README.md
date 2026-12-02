@@ -10,4 +10,4 @@ Starting with a default balance of Rs 5,000, users can check their current balan
 Planned New Feature: 
 - Creating methods displayMenu(), checkBalance(), withdraw(), and deposit() that will directly be called from the main method for each case so the code is easier to read and maintain.
 - Implementing a while loop to let the user perform multiple transactions without the program closing after one action controlled by a boolean variable.
-- getValidInt() helper method using try-catch exception handling to catch InputMismatchException and prevent non-numeric inputs from crashing the program.
+- Having getValidInt() helper method using try-catch exception to handle InputMismatchException and prevent non-numeric inputs from crashing the program.
