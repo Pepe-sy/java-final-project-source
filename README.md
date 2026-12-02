@@ -1,6 +1,3 @@
-
-Original Project & Attribution: Link to the source repository/file, credit the original author, and briefly explain what the existing program does.
-
 Attribution : Project created by aditibais-hub 
 Link to the source file [Original ATM_project.java](https://github.com/aditibais-hub/java_mini_projects/blob/main/ATM_project.java)
 
