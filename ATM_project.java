@@ -17,6 +17,7 @@ public class ATM_project {
         
         int choice = sc.nextInt();
         
+        // Depending on the number entered, the code executes one of four paths
         switch(choice){
             
         case 1:
