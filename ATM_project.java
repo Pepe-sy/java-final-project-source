@@ -1,7 +1,40 @@
 import java.util.Scanner;
 
 public class ATM_project {
-    public static void main(String[] args) {
+    
+	public void balanceCheck(int balance) {
+		System.out.println("My balance is  Rs "+ balance);
+	}
+	
+	public double withDraw(double w) {
+		System.out.println("Enter withdraw amount");
+		
+		double w = sc.nextInt();
+        
+        if(w <= balance){
+           balance = balance - w;
+           System.out.println("Money withdraw successfully");
+           System.out.println("Balance is : " + balance);
+       }
+       else {
+           System.out.println("Balance is insufficient");
+       }
+        return balance;
+	}
+	
+	public double depOsit(double d) {
+		 
+		System.out.println("Enter amount to deposit");
+         
+		double d = sc.nextInt();
+         
+         balance = balance + d;
+         
+         return balance;
+	}
+	
+	
+	public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
         
 
@@ -26,39 +59,25 @@ public class ATM_project {
         // Displays the current balance (5000)
        
     	   case 1:
-                System.out.println("My balance is  Rs "+ balance);
+    		   System.out.println(balanceCheck(balance));
                 break;
        // Prompts for a withdrawal amount (w)
        
     	   case 2:
-                System.out.println("Enter withdraw amount");
-                int w = sc.nextInt();
-               
-                if(w <= balance){
-                   balance = balance - w;
-                   System.out.println("Money withdraw successfully");
-                   System.out.println("Balance is : " + balance);
-               }
-               else{
-                   System.out.println("Balance is insufficient");
-               }
+    		   System.out.println(withDraw(w));
+                
                break;
         // Prompts for a deposit amount (d)   
         
     	   case 3:
-                System.out.println("Enter amount to deposit");
-                int d = sc.nextInt();
-                
-                balance = balance + d;
-                
-                System.out.println("Amount is deposited Successfully: Rs" + balance);
+    		   System.out.println(depOsit(d));
                 break;
         //  Exit printing Thank you
        
     	   case 4:
                 System.out.println("Thank you");
                 break;
-            // If the user enters any number other than 1–4, it prints "Invalid choice"    
+               
             default:
             	
                 System.out.println("Invalid choice");
