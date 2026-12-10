@@ -15,17 +15,22 @@ public class ATM_project {
 
         System.out.println("Enter choice");
         
-        int choice = sc.nextInt();
+       try {
+       
+    	   int choice = sc.nextInt();
         
         // Depending on the number entered, the code executes one of four paths
-        switch(choice){
+       
+    	   switch(choice){
           
         // Displays the current balance (5000)
-        case 1:
+       
+    	   case 1:
                 System.out.println("My balance is  Rs "+ balance);
                 break;
-        // Prompts for a withdrawal amount (w)
-        case 2:
+       // Prompts for a withdrawal amount (w)
+       
+    	   case 2:
                 System.out.println("Enter withdraw amount");
                 int w = sc.nextInt();
                
@@ -39,7 +44,8 @@ public class ATM_project {
                }
                break;
         // Prompts for a deposit amount (d)   
-        case 3:
+        
+    	   case 3:
                 System.out.println("Enter amount to deposit");
                 int d = sc.nextInt();
                 
@@ -48,7 +54,8 @@ public class ATM_project {
                 System.out.println("Amount is deposited Successfully: Rs" + balance);
                 break;
         //  Exit printing Thank you
-        case 4:
+       
+    	   case 4:
                 System.out.println("Thank you");
                 break;
             // If the user enters any number other than 1–4, it prints "Invalid choice"    
@@ -56,6 +63,14 @@ public class ATM_project {
             	
                 System.out.println("Invalid choice");
                 break;
+    	   }
+    	   catch(InputMismatchException e) {
+    		   System.out.println("Invalid input, please enter a number between 1 and 4");
+    	   }
+    	   
+    	   finally {
+    		   sc.close();    	  
+    		   }
 
 
         }
