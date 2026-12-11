@@ -1,16 +1,18 @@
 import java.util.Scanner;
-import java.util.InputMismatchException;
+import java.util.InputMismatchException; // to handle exception 
 public class ATM_project {
     
 	static Scanner sc = new Scanner(System.in);
    
 	static double balance = 5000;
     
+	// 1st method to check the balance
 	public void balanceCheck() {
 		
 		System.out.println("My balance is  Rs "+ balance);
 	}
-	
+	// 2nd method to manage the withdrawal request
+	// Try and catch blocks to handle input mismatches 
 	public static double withDraw() {
 		
 		System.out.println("Enter withdraw amount");
@@ -36,7 +38,8 @@ public class ATM_project {
          }
         return balance;
 	}
-	
+	// 3rd method to manage the deposit request 
+	// Try and catch blocks to handle input mismatches 
 	public static double depOsit() {
 		 
 		System.out.println("Enter amount to deposit");
